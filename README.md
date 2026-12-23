@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I'm Trisha Black
 
-<!--
-**trishab/trishab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build products where analyst relations, AI and health data meet. I run an analyst relations practice at [trishablack.com](https://trishablack.com) and built [AAEO](https://aaeo.trishablack.com), a platform for it.
 
-Here are some ideas to get you started:
+**I'm looking for product roles.** Most of what's here shows how I work: start from evidence, write down the decisions, and publish what didn't hold up as well as what did.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured work
+
+| Project | What it is |
+|---|---|
+| [AAEO docs](https://github.com/trishab/aaeo-docs) | Public documentation for the AAEO platform. |
+| [Endometriosis ED reanalysis](https://github.com/trishab/endo-evidence-ed-hcup) | An open reanalysis of US emergency visits for endometriosis, 2016–2023, built from free HCUPnet data. It includes a record of the findings that didn't hold up. |
+| [Endometriosis fibrosis reproducibility](https://github.com/trishab/endometriosis-fibrosis-reproducibility) | A cross-organ genomic reanalysis packaged so anyone can rerun it. |
+| [Endometriosis research-gap bibliometrics](https://github.com/trishab/endo-fibrosis-bibliometrics) | PubMed text mining that reproduces and extends a published study of the endometriosis research gap. |
+
+### Writing
+
+- [Quoting analyst research, reprints, and AI](https://trishablack.com/insights/quoting-analyst-research)
